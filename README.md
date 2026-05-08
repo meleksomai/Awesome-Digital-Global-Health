@@ -33,6 +33,7 @@ A curated list of awesome Digital Global Health software, resources, and courses
 ### Analytics
 
 * [DHIS 2](https://github.com/dhis2/dhis2-core) - Flexible, web-based open-source information system with awesome visualization features including GIS, charts and pivot tables.
+* [Hantascan](https://hantascan.com) - Live global hantavirus map showing reported cases, deaths, country totals, and outbreak locations.
 
 ### SMS Platforms
 

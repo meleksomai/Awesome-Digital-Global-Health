@@ -28,6 +28,7 @@ A curated list of awesome Digital Global Health software, resources, and courses
 
 * [Dimagi CommCare](https://github.com/dimagi/commcare-core) - Open source mobile data collection platform mobile platform for low-resource settings.
 * [MIT SANA](https://github.com/SanaMobile/sana.mobile) - Open source and highly customizable end-to-end mobile telehealth platform.
+* [AuraPPH](https://github.com/AuraPPH) - Open-source offline student research prototype for postpartum haemorrhage blood-loss estimation in low-resource settings, currently using pad-free synthetic validation only.
 
 
 ### Analytics
